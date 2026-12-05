@@ -17,9 +17,10 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'Burger House',
       'Royal Burger',
       'Seafood',
-      'Juicy',
       'Slice Town',
-      'Food Grocery',
+      'Olive & Ember',
+      'Crust Club',
+      'Cinderjack',
     ],
   },
   {
@@ -37,6 +38,9 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'Cocktail',
       'Volt Energy Drink',
       'Revo',
+      'First Crack Coffee',
+      'Juicy',
+      'Bramble & Rye',
     ],
   },
   {
@@ -53,6 +57,8 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'Clothes Ecommerce',
       'Glasses',
       'Bags',
+      'Skin Routine',
+      'Pleat',
     ],
   },
   {
@@ -74,6 +80,18 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'AR Bookstore',
       'Makeup Artist',
       'Stationery',
+      'Sonata',
+      'Harbor & Hill',
+      'Fade Bros',
+      'Food Grocery',
+      'Larchmere',
+      'Quoin',
+      'Vennick Clay',
+      'Frond',
+      'Bloom',
+      'Bonfield Bikes',
+      'Kiln & Co.',
+      'Delia Quintero',
     ],
   },
   {
@@ -85,6 +103,9 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'Dawid Gym',
       '3D Gym',
       'Gym',
+      'Keel',
+      'Salt & Sage',
+      'Foothill Performance',
     ],
   },
   {
@@ -96,8 +117,10 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'DietBowl',
       'Medical Lab',
       'Spa',
-      'Skin Routine',
       'Beauty of Skin',
+      'Healthcare Hub',
+      'Serene Minds',
+      'NovaLab',
     ],
   },
   {
@@ -110,6 +133,11 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'Flight Company',
       'Safari',
       'Boat Rental',
+      'Saltwind',
+      'Casa Marea',
+      'Tamarack Pines',
+      'Pool',
+      'The Fallow Hart',
     ],
   },
   {
@@ -123,6 +151,12 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'PresenteLandia',
       'Desert Gift',
       'Flower Shop',
+      'Summit',
+      'Ivy & Ash',
+      'Solstice',
+      'Ines Morrow Photography',
+      'Hollyhock Flowers',
+      'Amara & Theo',
     ],
   },
   {
@@ -134,6 +168,7 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'Car Dealership',
       'Car Wash',
       'Car Rental',
+      'Bellcrank',
     ],
   },
   {
@@ -144,6 +179,8 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'Gaming Lounge',
       'Gaming Cafe',
       'PlayStation',
+      'Cuefold',
+      'The Garnet',
     ],
   },
   {
@@ -151,12 +188,16 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
     title: 'Home Improvement',
     subtitle: 'Construction, renovation & home design',
     titles: [
-      'Pool',
       'Construction',
       'Aluminum & Glass',
       'Kitchen Studio',
       'Water Purification',
       'Moving',
+      'DesignCafe',
+      'Interior Studio',
+      'Engineering',
+      'Corbel',
+      'Lintel',
     ],
   },
   {
@@ -170,6 +211,8 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'Appliance Repair',
       'Cleaning',
       'Plumbing',
+      'Cogmere',
+      'Brightline',
     ],
   },
   {
@@ -181,7 +224,26 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'MacBook',
       'Brainwave',
       'Affinity Labs',
-      'Digital Reality',
+      'Heatloop',
+      'Launch',
+      'Nightjar',
+      'Tally',
+      'Wardline',
+      'Pocket',
+      'Planwick',
+      'Tessel',
+      'Tracewick',
+      'Prism',
+      'Forge',
+      'RelayDocs',
+      'Northstar',
+      'Cipheroak',
+      'Slatework',
+      'Hashfen',
+      'Weftiq',
+      'Latchline',
+      'Loftwing',
+      'Orbit',
     ],
   },
   {
@@ -190,7 +252,6 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
     subtitle: 'Consulting, logistics & corporate services',
     titles: [
       'Logistics',
-      'Engineering',
       'Accounting AccuLedger',
       'Insurance',
       'Solar Energy',
@@ -198,6 +259,13 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'Printing Shop',
       'Logistics Company',
       'Justice',
+      'Bearing',
+      'Pennington Law',
+      'Guardmere',
+      'Frispes',
+      'Isoline',
+      'Hartwell & Sloane',
+      'Fernley Whitcomb',
     ],
   },
   {
@@ -210,6 +278,13 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'Fluency Sprint',
       'Tutor',
       'English Literature',
+      'Marnie Draws',
+      'Sonata Music Rooms',
+      'Loamstead',
+      'Northfield Academy',
+      'Praxlet',
+      'Brayline Driving School',
+      'Lingua',
     ],
   },
   {
@@ -220,12 +295,126 @@ const LANDING_CATEGORIES: { id: string; title: string; subtitle: string; titles:
       'Palestinian Stories',
       'Word of mouth',
       'SAS Solutions',
-      'DesignCafe',
-      'Interior Studio',
       'Buzz World',
       'Digital Studio',
       'Hanachi',
       'Sunny Side Agency',
+      'Northbound',
+      'Rillmark',
+      'Overtone',
+      'Clemency Thorne',
+      'Digital Reality',
+      'Raster',
+      'Marigold Static',
+      'Mira Okafor',
+      'Imke Vos',
+      'The Ledger',
+      'Landing Page Atlas',
+      'Sidecar',
+      'Pomelo Press',
+    ],
+  },
+  {
+    id: 'clinics-specialists',
+    title: 'Clinics & Specialists',
+    subtitle: 'Dental, dermatology & medical practices',
+    titles: [
+      'Dentics',
+      'YC Dental',
+      'Brightside Dental',
+      'GlowSkin Clinic',
+      'Dr. Naresh Yadav',
+      "Flourish Women's Clinic",
+      'VL Aesthetics',
+      'Budd Bay',
+      'Pipit',
+      'Omicron Clinic',
+      'Grin Lane Dental',
+      'LuxeSmile Dental Clinic',
+      'Willowbrook Clinic',
+      'Meenakshi Skin',
+      'CityCare Hospital',
+      'Ledgerock Physical Therapy',
+      '32 Smiles',
+      'Sweetgum',
+    ],
+  },
+  {
+    id: 'nonprofit-community',
+    title: 'Nonprofit & Community',
+    subtitle: 'Charities, causes & social impact',
+    titles: [
+      'Clearwater',
+      'Riverbend Church',
+      'Mosaic',
+    ],
+  },
+]
+
+const SYSTEM_CATEGORIES: { id: string; title: string; subtitle: string; titles: string[] }[] = [
+  {
+    id: 'healthcare',
+    title: 'Healthcare',
+    subtitle: 'Clinics, hospitals & pharmacy platforms',
+    titles: [
+      'Clinic Management',
+      'Patient Management',
+      'Pharmacy Management',
+      'Hospital Managment',
+    ],
+  },
+  {
+    id: 'fitness-wellness',
+    title: 'Fitness & Wellness',
+    subtitle: 'Gyms, salons & booking platforms',
+    titles: [
+      'Gym Management System',
+      'Arabic Gym System',
+      'SalonFlow',
+      'SPA Booking System',
+    ],
+  },
+  {
+    id: 'business-finance',
+    title: 'Business & Finance',
+    subtitle: 'ERP, CRM, accounting & inventory',
+    titles: [
+      'Ones ERP',
+      'CRM',
+      'Arabic Accounting System',
+      'Inventory Pro',
+      'Case Box',
+    ],
+  },
+  {
+    id: 'hr-education',
+    title: 'HR & Education',
+    subtitle: 'Workforce, hiring & school management',
+    titles: [
+      'HRMS System',
+      'Recruitment Agency System',
+      'School Management System',
+    ],
+  },
+  {
+    id: 'operations-analytics',
+    title: 'Operations & Analytics',
+    subtitle: 'Logistics & business intelligence',
+    titles: [
+      'Analytics Dashboard',
+      'Logistics System',
+    ],
+  },
+  {
+    id: 'services-retail',
+    title: 'Services & Retail',
+    subtitle: 'Restaurants, retail, rentals & venues',
+    titles: [
+      'POSR Restaurant',
+      'Digital Menu',
+      'Super Market',
+      'PS.VAR Manager',
+      'Drive X Car Rental',
     ],
   },
 ]
@@ -359,7 +548,7 @@ export function PortfolioCarousel() {
         "InventoryPro: a full-stack inventory and sales management system. Sales invoices automatically decrease stock and purchases increase it, using MySQL transactions. Includes a printable invoice, low-stock alerts, revenue and top-customer reports, an inventory audit log and role-based access for Admin, Inventory Manager and Cashier.",
     },
       {
-      title: " SalonFlow",
+      title: "SalonFlow",
       image: "/Projects/systems/salonflow.jpg",
       CaseStudy: "https://salonflowcasestudy.vercel.app/",
       technologies: [
@@ -513,7 +702,21 @@ export function PortfolioCarousel() {
       description:
         "A recruitment platform focused on connecting talent and opportunities through a modern, responsive digital experience.",
     },
-    
+
+    {
+      title: "PS.VAR Manager",
+      image: "/Projects/systems/playstation.jpg",
+      CaseStudy: "https://playstationcasestudy.vercel.app/",
+      technologies: [
+        "Spring Boot",
+        "Angular",
+        "MongoDB",
+        "JHipster",
+      ],
+      description:
+        "An integrated management system for PlayStation lounges and gaming cafés built with Spring Boot, Angular and MongoDB. It handles device time tracking with live pricing, café order management across three price tiers, table-to-device conversion, employee shifts, financial reports and role-based access, with instant receipt printing.",
+    },
+
     //-----------------------------------
     // LANDING PAGES
     //---------------------------------------
@@ -1530,6 +1733,969 @@ export function PortfolioCarousel() {
       description:
         "A creative agency landing page presenting services, portfolio work, team, and client inquiries.",
     },
+
+    {
+      title: "Dentics",
+      image: "/Projects/landingPages/dentics.png",
+      liveDemo: "https://dentics-iota.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A modern dental clinic landing page featuring services, specialist profiles, clinic benefits and online appointment booking.",
+    },
+
+    {
+      title: "Sonata",
+      image: "/Projects/landingPages/sonata-watches.png",
+      liveDemo: "https://sonata-delta.vercel.app/",
+      technologies: ["React", "Vite", "GSAP"],
+      description:
+        "A premium watch e-commerce landing page showcasing collections, product details, craftsmanship features and a luxury brand experience.",
+    },
+
+    {
+      title: "VL Aesthetics",
+      image: "/Projects/landingPages/vl-aesthetics.png",
+      liveDemo: "https://aesthetics-taupe-six.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An aesthetics and physiotherapy clinic landing page presenting treatments, specialist team, testimonials and appointment booking.",
+    },
+
+    {
+      title: "GlowSkin Clinic",
+      image: "/Projects/landingPages/skin-clinic.png",
+      liveDemo: "https://landing11-skinclinic.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript"],
+      description:
+        "A skincare clinic landing page featuring premium treatments, products, cart and customer feedback sections.",
+    },
+
+    {
+      title: "Dr. Naresh Yadav",
+      image: "/Projects/landingPages/cardiologist.png",
+      liveDemo: "https://landing11-cardiologist.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A cardiologist personal brand landing page highlighting cardiac services, credentials, patient testimonials and appointment booking.",
+    },
+
+    {
+      title: "Healthcare Hub",
+      image: "/Projects/landingPages/healthcare.png",
+      liveDemo: "https://landing11-healthcare.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A professional healthcare landing page showcasing departments, services, care journey and appointment booking.",
+    },
+
+    {
+      title: "Flourish Women's Clinic",
+      image: "/Projects/landingPages/womens-clinic.png",
+      liveDemo: "https://landing-1100.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A women's health clinic landing page presenting services, specialists, patient care and consultation booking.",
+    },
+
+    {
+      title: "Frispes",
+      image: "/Projects/landingPages/co-working.png",
+      liveDemo: "https://landing-11-nine.vercel.app/",
+      technologies: ["React", "Vite", "Tailwind CSS"],
+      description:
+        "A co-working space landing page showcasing workspace options, amenities, membership plans and location details.",
+    },
+
+    {
+      title: "YC Dental",
+      image: "/Projects/landingPages/dental-clinic.png",
+      liveDemo: "https://landing11-dentalclinic.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A dental specialties center landing page presenting services, treatment gallery, patient reviews and appointment booking.",
+    },
+
+    {
+      title: "Bearing",
+      image: "/Projects/landingPages/compass.png",
+      liveDemo: "https://12-compass.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A leadership coaching landing page presenting programs, methodology, client results and free consultation booking.",
+    },
+
+    {
+      title: "Cuefold",
+      image: "/Projects/landingPages/cuefold.png",
+      liveDemo: "https://14-cuefold.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An independent theater landing page featuring current productions, seating info, accessibility details and ticket booking.",
+    },
+
+    {
+      title: "Overtone",
+      image: "/Projects/landingPages/echo.png",
+      liveDemo: "https://12-echo.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A podcast landing page showcasing episodes, hosts, listener reviews and subscription options across platforms.",
+    },
+
+    {
+      title: "Heatloop",
+      image: "/Projects/landingPages/heatloop.png",
+      liveDemo: "https://12-heatloop.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A thermal battery product landing page with technology details, savings estimator, company news and reservation booking.",
+    },
+
+    {
+      title: "Launch",
+      image: "/Projects/landingPages/launch.png",
+      liveDemo: "https://12-launch.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A SaaS product workspace landing page featuring roadmap, releases, pricing plans and customer testimonials.",
+    },
+
+    {
+      title: "Northbound",
+      image: "/Projects/landingPages/creative-studio.png",
+      liveDemo: "https://creativestudio-psi.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An independent creative studio landing page showcasing services, selected work, process and client testimonials.",
+    },
+
+    {
+      title: "Nightjar",
+      image: "/Projects/landingPages/drift.png",
+      liveDemo: "https://12-drift.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A sleep app landing page featuring a sounds library, smart alarm, wind-down routines and subscription pricing.",
+    },
+
+    {
+      title: "Saltwind",
+      image: "/Projects/landingPages/wander.png",
+      liveDemo: "https://13-wander.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A small-group travel company landing page featuring trips, destinations, traveler reviews and journal content.",
+    },
+
+    {
+      title: "Tally",
+      image: "/Projects/landingPages/tally.png",
+      liveDemo: "https://13-tally.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An invoicing and bookkeeping SaaS landing page with product features, pricing plans and customer stories.",
+    },
+
+    {
+      title: "Budd Bay",
+      image: "/Projects/landingPages/solace.png",
+      liveDemo: "https://13-solace.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A counseling and psychotherapy practice landing page presenting services, clinicians, fees and consultation booking.",
+    },
+
+    {
+      title: "Rillmark",
+      image: "/Projects/landingPages/rillmark.png",
+      liveDemo: "https://13-rillmark.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An independent motion design studio landing page showcasing a showreel, selected work, services and project inquiries.",
+    },
+
+    {
+      title: "Brightside Dental",
+      image: "/Projects/landingPages/clinic.png",
+      liveDemo: "https://14-clinic.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A family dental clinic landing page featuring services, team, patient reviews, insurance info and appointment booking.",
+    },
+
+    {
+      title: "Pennington Law",
+      image: "/Projects/landingPages/brief.png",
+      liveDemo: "https://14-brief.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An employment law attorney landing page presenting services, fixed fees, client reviews and consultation booking.",
+    },
+
+    {
+      title: "Marnie Draws",
+      image: "/Projects/landingPages/sketch.png",
+      liveDemo: "https://13-sketch.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An online drawing course landing page featuring courses, live workshops, student gallery and newsletter signup.",
+    },
+
+    {
+      title: "Tamarack Pines",
+      image: "/Projects/landingPages/canopy.png",
+      liveDemo: "https://14-canopy.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A campground and cabins landing page featuring sites, cabins, activities, rates and season booking.",
+    },
+
+    {
+      title: "Sonata Music Rooms",
+      image: "/Projects/landingPages/sonata-music.png",
+      liveDemo: "https://13-sonata.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A music school landing page featuring courses, teachers, weekly schedule, fees and beginner enrollment.",
+    },
+
+    {
+      title: "First Crack Coffee",
+      image: "/Projects/landingPages/roast.png",
+      liveDemo: "https://13-roast.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A specialty coffee roaster landing page featuring weekly roasts, subscriptions, brew guides and sourcing story.",
+    },
+
+    {
+      title: "Casa Marea",
+      image: "/Projects/landingPages/stay.png",
+      liveDemo: "https://13-stay.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A boutique hotel landing page featuring rooms, dining, experiences, offers and reservation booking.",
+    },
+
+    {
+      title: "Olive & Ember",
+      image: "/Projects/landingPages/bistro.png",
+      liveDemo: "https://14-bistro.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A wood-fired restaurant landing page featuring the menu, signature dishes, chef story, reviews and table reservations.",
+    },
+
+    {
+      title: "Guardmere",
+      image: "/Projects/landingPages/guardmere.png",
+      liveDemo: "https://14-guardmere.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An independent security consulting landing page presenting services, assessment process, readiness checklist and contact.",
+    },
+
+    {
+      title: "Clemency Thorne",
+      image: "/Projects/landingPages/chapter.png",
+      liveDemo: "https://14-chapter.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An author website landing page featuring books, events, book clubs, newsletter and an about-the-author section.",
+    },
+
+    {
+      title: "Harbor & Hill",
+      image: "/Projects/landingPages/estate.png",
+      liveDemo: "https://12-estate.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A real estate agency landing page featuring property search, neighborhood guides, services and home valuation booking.",
+    },
+
+    {
+      title: "Fade Bros",
+      image: "/Projects/landingPages/fade.png",
+      liveDemo: "https://12-fade.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A barbershop landing page featuring services, barbers, prices, locations and chair booking.",
+    },
+
+    {
+      title: "Keel",
+      image: "/Projects/landingPages/fitness.png",
+      liveDemo: "https://12-fitness.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A fitness club landing page featuring classes, coaches, membership plans and free trial booking.",
+    },
+
+    {
+      title: "Bellcrank",
+      image: "/Projects/landingPages/garage.png",
+      liveDemo: "https://12-garage-beige.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An auto repair shop landing page featuring services, transparent prices, inspection booking and customer reviews.",
+    },
+
+    {
+      title: "Crust Club",
+      image: "/Projects/landingPages/slice.png",
+      liveDemo: "https://13-slice.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A pizza restaurant landing page featuring the menu, deals, locations, catering and online ordering.",
+    },
+
+    {
+      title: "Isoline",
+      image: "/Projects/landingPages/isolines.png",
+      liveDemo: "https://15-coworking.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A co-working space landing page organized around three floors of decreasing noise, with room tours, membership plans and member stories.",
+    },
+
+    {
+      title: "Salt & Sage",
+      image: "/Projects/landingPages/salt-sage.png",
+      liveDemo: "https://15-flow.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A yoga studio landing page featuring class schedules, teacher profiles, pricing, workshops and mat booking.",
+    },
+
+    {
+      title: "Clearwater",
+      image: "/Projects/landingPages/clearwater.png",
+      liveDemo: "https://15-nonprofit.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A nonprofit landing page for a clean water charity, featuring programs, field stories, donation appeals and impact metrics.",
+    },
+
+    {
+      title: "Raster",
+      image: "/Projects/landingPages/raster.png",
+      liveDemo: "https://15-studio-jet.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An independent design studio landing page showcasing identity, digital product, editorial and wayfinding work.",
+    },
+
+    {
+      title: "Summit",
+      image: "/Projects/landingPages/summit.png",
+      liveDemo: "https://15-summit.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A tech conference landing page featuring speakers, schedule, venue info, sponsors and ticket sales.",
+    },
+
+    {
+      title: "Pipit",
+      image: "/Projects/landingPages/pipit.png",
+      liveDemo: "https://15-therapist.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A children's speech and language therapy practice landing page with services, therapist profiles, fees and booking.",
+    },
+
+    {
+      title: "Wardline",
+      image: "/Projects/landingPages/wardline.png",
+      liveDemo: "https://15-wardline.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A compliance automation SaaS landing page for SOC 2, ISO 27001 and HIPAA readiness, with pricing and integrations.",
+    },
+
+    {
+      title: "Pocket",
+      image: "/Projects/landingPages/pocket.png",
+      liveDemo: "https://15-pocket.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A personal finance app landing page featuring budgeting, bill tracking, savings goals and subscription pricing.",
+    },
+
+    {
+      title: "Planwick",
+      image: "/Projects/landingPages/planwick.png",
+      liveDemo: "https://15-planwick.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A product planning SaaS landing page for roadmaps, priorities and release planning, with integrations and pricing.",
+    },
+
+    {
+      title: "Omicron Clinic",
+      image: "/Projects/landingPages/omicron.png",
+      liveDemo: "https://15-opthalmologist.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An ophthalmology clinic landing page featuring eye services, specialists, treatments and appointment booking.",
+    },
+
+    {
+      title: "Ivy & Ash",
+      image: "/Projects/landingPages/ivy-ash.png",
+      liveDemo: "https://16-soiree.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A wedding and event planning studio landing page with service packages, portfolio, budget estimator and inquiries.",
+    },
+
+    {
+      title: "Solstice",
+      image: "/Projects/landingPages/solstice.png",
+      liveDemo: "https://16-solstice.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A music and food festival landing page featuring lineup, schedule, tickets, venue info and camping options.",
+    },
+
+    {
+      title: "Larchmere",
+      image: "/Projects/landingPages/larchmere.png",
+      liveDemo: "https://16-spine.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An independent bookstore and café landing page with shop catalog, events, book clubs and staff picks.",
+    },
+
+    {
+      title: "Marigold Static",
+      image: "/Projects/landingPages/marigold-static.png",
+      liveDemo: "https://16-tempo.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A music band landing page featuring the new album, tour dates, merch store and fan club signup.",
+    },
+
+    {
+      title: "Tessel",
+      image: "/Projects/landingPages/tessel.png",
+      liveDemo: "https://16-tessel.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A form and survey builder SaaS landing page with logic, payments, integrations and template gallery.",
+    },
+
+    {
+      title: "Tracewick",
+      image: "/Projects/landingPages/tracewick.png",
+      liveDemo: "https://16-tracewick.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An observability platform landing page for distributed tracing, metrics and logs, with console and pricing.",
+    },
+
+    {
+      title: "Quoin",
+      image: "/Projects/landingPages/quoin.png",
+      liveDemo: "https://16-quoin.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An architectural salvage yard landing page featuring reclaimed materials, project boards, care notes and yard visits.",
+    },
+
+    {
+      title: "Prism",
+      image: "/Projects/landingPages/prism.png",
+      liveDemo: "https://16-prism.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An AI research assistant SaaS landing page with cited answers, 40+ integrations and API access.",
+    },
+
+    {
+      title: "Mira Okafor",
+      image: "/Projects/landingPages/mira-okafor.png",
+      liveDemo: "https://16-portfolio.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A product designer portfolio landing page featuring selected work, services, testimonials and contact details.",
+    },
+
+    {
+      title: "Imke Vos",
+      image: "/Projects/landingPages/imke-vos.png",
+      liveDemo: "https://16-notebook.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An engineering blog landing page with post archive, series, tags and newsletter subscription.",
+    },
+
+    {
+      title: "Vennick Clay",
+      image: "/Projects/landingPages/vennick-clay.png",
+      liveDemo: "https://glaze-gilt.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A handmade pottery shop landing page featuring stoneware collections, workshops, kiln-opening events and studio visits.",
+    },
+
+    {
+      title: "Riverbend Church",
+      image: "/Projects/landingPages/riverbend-church.png",
+      liveDemo: "https://gather-six-kohl.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A community church landing page with service times, sermon archive, ministries, small groups and visitor information.",
+    },
+
+    {
+      title: "Frond",
+      image: "/Projects/landingPages/frond.png",
+      liveDemo: "https://frond-azure.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An independent plant shop landing page with a plant finder quiz, care guides, subscriptions and local delivery.",
+    },
+
+    {
+      title: "Forge",
+      image: "/Projects/landingPages/forge.png",
+      liveDemo: "https://forge-rosy-psi.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A webhooks infrastructure SaaS landing page with API explorer, pricing, SDK docs and reliability metrics.",
+    },
+
+    {
+      title: "RelayDocs",
+      image: "/Projects/landingPages/relaydocs.png",
+      liveDemo: "https://landing17-docs1.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A documentation site landing page for a lightweight HTTP client, with guides, API reference and changelog.",
+    },
+
+    {
+      title: "Northstar",
+      image: "/Projects/landingPages/northstar.png",
+      liveDemo: "https://dashboard-pi-self.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An e-commerce admin dashboard interface with revenue analytics, orders, customers, products and activity feed.",
+    },
+
+    {
+      title: "Bramble & Rye",
+      image: "/Projects/landingPages/bramble-rye.png",
+      liveDemo: "https://landing17-crumb1.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An artisan bakery and cafe landing page with preorder system, celebration cake builder, menu and reviews.",
+    },
+
+    {
+      title: "Hartwell & Sloane",
+      image: "/Projects/landingPages/hartwell-sloane.png",
+      liveDemo: "https://landing17-counsel1.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A law firm landing page with practice areas, attorney profiles, case results, insights and consultation booking.",
+    },
+
+    {
+      title: "Cogmere",
+      image: "/Projects/landingPages/cogmere.png",
+      liveDemo: "https://landing17-cogmere1.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An independent bicycle repair workshop landing page with service pricing, repair estimates and ride notes.",
+    },
+
+    {
+      title: "Cipheroak",
+      image: "/Projects/landingPages/cipheroak.png",
+      liveDemo: "https://landing17-cipheroak.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A crypto self-custody security studio landing page offering key ceremonies, vault setups and recovery planning.",
+    },
+
+    {
+      title: "Loamstead",
+      image: "/Projects/landingPages/loamstead.png",
+      liveDemo: "https://18-sprout.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A gardening school landing page with practical courses, a bed planner tool, schedule and instructor profiles.",
+    },
+
+    {
+      title: "Slatework",
+      image: "/Projects/landingPages/slatework.png",
+      liveDemo: "https://18-slatework.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An applicant tracking system SaaS landing page with interactive hiring pipeline, scorecards and pricing.",
+    },
+
+    {
+      title: "Ines Morrow Photography",
+      image: "/Projects/landingPages/ines-morrow.png",
+      liveDemo: "https://18-lens.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A wedding and portrait photographer portfolio landing page with galleries, packages and inquiry form.",
+    },
+
+    {
+      title: "The Ledger",
+      image: "/Projects/landingPages/the-ledger.png",
+      liveDemo: "https://18-ledger.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A slow journalism magazine landing page with essay archive, topics, most-read list and newsletter signup.",
+    },
+
+    {
+      title: "Landing Page Atlas",
+      image: "/Projects/landingPages/landing-page-atlas.png",
+      liveDemo: "https://18-landing-page-atlas.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A showcase of sixty hand-built landing page designs across ten families, with filterable catalogue and MIT license.",
+    },
+
+    {
+      title: "Corbel",
+      image: "/Projects/landingPages/corbel.png",
+      liveDemo: "https://18-keystone1.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An architecture and construction design-build firm landing page with projects, services, process and estimator.",
+    },
+
+    {
+      title: "Hashfen",
+      image: "/Projects/landingPages/hashfen.png",
+      liveDemo: "https://18-hashfen.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A blockchain network research landing page with editable network profiles, transaction planner and watchlist.",
+    },
+
+    {
+      title: "Bloom",
+      image: "/Projects/landingPages/bloom.png",
+      liveDemo: "https://18-bloom-plum.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A hair, nail and skin salon landing page with service menu, team profiles, before-and-after gallery and booking.",
+    },
+
+    {
+      title: "Fernley Whitcomb",
+      image: "/Projects/landingPages/fernley-whitcomb.png",
+      liveDemo: "https://18-accrue1.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A CPA firm landing page with tax services, deadline calendar, fee estimator, client portal and team profiles.",
+    },
+
+    {
+      title: "Northfield Academy",
+      image: "/Projects/landingPages/northfield-academy.png",
+      liveDemo: "https://18-academy1.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An online learning platform landing page with courses in design, code and data, learning paths and certificates.",
+    },
+
+    {
+      title: "Serene Minds",
+      image: "/Projects/landingPages/serene-minds.png",
+      liveDemo: "https://19-sereneminds.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A mental wellness platform landing page with focus areas, clinician-written insights and free guided resources.",
+    },
+
+    {
+      title: "Foothill Performance",
+      image: "/Projects/landingPages/foothill-performance.png",
+      liveDemo: "https://19-personaltraining.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A personal training studio landing page with goal-based programs, pricing tiers, client results and booking.",
+    },
+
+    {
+      title: "Hollyhock Flowers",
+      image: "/Projects/landingPages/hollyhock-flowers.png",
+      liveDemo: "https://19-petal.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A florist landing page with same-day bouquet delivery, flower subscriptions, wedding services and care guides.",
+    },
+
+    {
+      title: "Praxlet",
+      image: "/Projects/landingPages/praxlet.png",
+      liveDemo: "https://19-praxlet.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A modular robotics kit landing page for classrooms and clubs, with module catalog, kit configurator and projects.",
+    },
+
+    {
+      title: "Sidecar",
+      image: "/Projects/landingPages/sidecar.png",
+      liveDemo: "https://19-sidecar.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A product design and engineering studio landing page with case studies, services, process timeline and pricing.",
+    },
+
+    {
+      title: "Grin Lane Dental",
+      image: "/Projects/landingPages/grin-lane-dental.png",
+      liveDemo: "https://19-smile.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A family dental clinic landing page with treatments, pricing, insurance info, team profiles and online booking.",
+    },
+
+    {
+      title: "Bonfield Bikes",
+      image: "/Projects/landingPages/bonfield-bikes.png",
+      liveDemo: "https://19-sprocket.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A cargo e-bike brand landing page with batch reservations, range estimator, specs calculator and build options.",
+    },
+
+    {
+      title: "Brayline Driving School",
+      image: "/Projects/landingPages/brayline.png",
+      liveDemo: "https://19-steer.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A driving school landing page with lesson pricing, instructor profiles, permit test practice and booking.",
+    },
+
+    {
+      title: "Amara & Theo",
+      image: "/Projects/landingPages/amara-theo.png",
+      liveDemo: "https://19-vows.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A wedding invitation website with countdown, our story, weekend schedule, travel details, registry and RSVP.",
+    },
+
+    {
+      title: "Weftiq",
+      image: "/Projects/landingPages/weftiq.png",
+      liveDemo: "https://19-weftiq.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A workflow automation SaaS landing page with recipes, flow builder, integrations and transparent pricing.",
+    },
+
+    {
+      title: "The Fallow Hart",
+      image: "/Projects/landingPages/fallow-hart.png",
+      liveDemo: "https://20-hearth.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A country inn and tavern landing page with rooms, menus, hiking trails, dog-friendly info and gift certificates.",
+    },
+
+    {
+      title: "Latchline",
+      image: "/Projects/landingPages/latchline.png",
+      liveDemo: "https://20-latchline.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A customer onboarding platform landing page with playbooks, shared boards, time-to-value metrics and pricing.",
+    },
+
+    {
+      title: "Lingua",
+      image: "/Projects/landingPages/lingua.png",
+      liveDemo: "https://20-lingua.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A language school landing page with six languages, in-person and online classes, placement test and teacher profiles.",
+    },
+
+    {
+      title: "Lintel",
+      image: "/Projects/landingPages/lintel.png",
+      liveDemo: "https://20-lintel.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An architecture practice landing page with selected projects, process, journal and project brief builder.",
+    },
+
+    {
+      title: "Loftwing",
+      image: "/Projects/landingPages/loftwing.png",
+      liveDemo: "https://20-loftwing.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An email marketing SaaS landing page with waitlist cohorts, product tour, deliverability checks and migration guide.",
+    },
+
+    {
+      title: "Kiln & Co.",
+      image: "/Projects/landingPages/kiln-co.png",
+      liveDemo: "https://20-market.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A handmade ceramics shop landing page with stoneware collections, studio story, reviews and cart.",
+    },
+
+    {
+      title: "The Garnet",
+      image: "/Projects/landingPages/garnet-theater.png",
+      liveDemo: "https://20-matinee.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A nonprofit single-screen movie theater landing page with showtimes, events, membership tiers and accessibility info.",
+    },
+
+    {
+      title: "NovaLab",
+      image: "/Projects/landingPages/novalab.jpg",
+      liveDemo: "https://20-medicallab.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A medical laboratory landing page (in French) with test catalog and pricing, home sample collection and online booking.",
+    },
+
+    {
+      title: "LuxeSmile Dental Clinic",
+      image: "/Projects/landingPages/luxesmile.png",
+      liveDemo: "https://20-luxesmile.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A premium dental clinic landing page with services, before-and-after results, doctor profiles and appointment booking.",
+    },
+
+    {
+      title: "Willowbrook Clinic",
+      image: "/Projects/landingPages/willowbrook.png",
+      liveDemo: "https://20-healthcare.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A family medicine clinic landing page with services, physician profiles, patient testimonials and appointment requests.",
+    },
+
+    {
+      title: "Pleat",
+      image: "/Projects/landingPages/pleat.png",
+      liveDemo: "https://22-pleat.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A clothing alterations and repair studio landing page with services, work gallery, estimate builder and fitting booking.",
+    },
+
+    {
+      title: "Meenakshi Skin",
+      image: "/Projects/landingPages/meenakshi-skin.png",
+      liveDemo: "https://21-meenakshiskin.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A dermatology clinic landing page with treatment categories, consultation process, doctor profile and appointment form.",
+    },
+
+    {
+      title: "CityCare Hospital",
+      image: "/Projects/landingPages/citycare-hospital.png",
+      liveDemo: "https://21-hospital-x193.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A multi-department hospital landing page with departments overview, facilities, doctors and appointment booking.",
+    },
+
+    {
+      title: "Ledgerock Physical Therapy",
+      image: "/Projects/landingPages/ledgerock-pt.png",
+      liveDemo: "https://21-mend-x3gb.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A physical therapy clinic landing page with body-map symptom finder, treatments, team profiles and online booking.",
+    },
+
+    {
+      title: "32 Smiles",
+      image: "/Projects/landingPages/thirty-two-smiles.png",
+      liveDemo: "https://21-32smile.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A dental clinic and college landing page combining patient services, professional courses and research sections.",
+    },
+
+    {
+      title: "Mosaic",
+      image: "/Projects/landingPages/mosaic-arts.png",
+      liveDemo: "https://21-mosaic.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A community arts center landing page with workshops, exhibitions, event program, space rentals and volunteering.",
+    },
+
+    {
+      title: "Orbit",
+      image: "/Projects/landingPages/orbit.png",
+      liveDemo: "https://21-orbit.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A shift scheduling SaaS landing page for hospitality teams, with interactive schedule builder, swaps and labor cost tools.",
+    },
+
+    {
+      title: "Delia Quintero",
+      image: "/Projects/landingPages/delia-quintero.png",
+      liveDemo: "https://22-atlas14.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A real estate agent landing page with property valuation tool, listings, neighborhood guides and client testimonials.",
+    },
+
+    {
+      title: "Cinderjack",
+      image: "/Projects/landingPages/cinderjack.png",
+      liveDemo: "https://22-brew16.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An independent brewery and taproom landing page with beer menu, events, tours, merch shop and private bookings.",
+    },
+
+    {
+      title: "Brightline",
+      image: "/Projects/landingPages/brightline.png",
+      liveDemo: "https://22-handy10.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A home services landing page covering plumbing, electrical, HVAC and remodels with instant quote tool and reviews.",
+    },
+
+    {
+      title: "Pomelo Press",
+      image: "/Projects/landingPages/pomelo-press.png",
+      liveDemo: "https://22-overprint1.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "An illustrator portfolio and shop landing page with selected work, print shop, commissions and newsletter.",
+    },
+
+    {
+      title: "Sweetgum",
+      image: "/Projects/landingPages/sweetgum-vet.png",
+      liveDemo: "https://22-paws16.vercel.app/",
+      technologies: ["HTML", "CSS", "JavaScript", "Responsive Web Design"],
+      description:
+        "A veterinary clinic landing page for dogs, cats, rabbits and exotics with vaccine planner, pricing and booking.",
+    },
   ], [])
 
   const landingPageStartIndex = projects.findIndex((project) => project.title === 'FERROVA')
@@ -1537,30 +2703,32 @@ export function PortfolioCarousel() {
   const systemsProjects = useMemo(() => projects.slice(0, landingPageStartIndex), [projects, landingPageStartIndex])
   const landingProjects = useMemo(() => projects.slice(landingPageStartIndex), [projects, landingPageStartIndex])
 
-  const activeCategoryData = LANDING_CATEGORIES.find((c) => c.id === activeSubcategory)
+  const activeCategoryData = (activeCategory === 'systems' ? SYSTEM_CATEGORIES : LANDING_CATEGORIES).find((c) => c.id === activeSubcategory)
 
   const visibleProjects = useMemo(() => {
-    if (activeCategory === 'systems') return systemsProjects
-    if (activeCategory === 'landingPages' && activeSubcategory) {
-      return landingProjects.filter((project) => activeCategoryData?.titles.includes(project.title))
+    if ((activeCategory === 'systems' || activeCategory === 'landingPages') && activeSubcategory) {
+      const pool = activeCategory === 'systems' ? systemsProjects : landingProjects
+      return pool.filter((project) => activeCategoryData?.titles.includes(project.title))
     }
     return []
   }, [activeCategory, activeSubcategory, activeCategoryData, systemsProjects, landingProjects])
 
   const categoryCards = useMemo(() => {
-    if (activeCategory !== 'landingPages' || activeSubcategory) return []
-    return LANDING_CATEGORIES.map((category) => {
-      const categoryProjects = landingProjects.filter((project) => category.titles.includes(project.title))
+    if (!activeCategory || activeSubcategory) return []
+    const categories = activeCategory === 'systems' ? SYSTEM_CATEGORIES : LANDING_CATEGORIES
+    const pool = activeCategory === 'systems' ? systemsProjects : landingProjects
+    return categories.map((category) => {
+      const categoryProjects = pool.filter((project) => category.titles.includes(project.title))
       return {
         ...category,
         image: categoryProjects[0]?.image ?? '',
         count: categoryProjects.length,
       }
     })
-  }, [activeCategory, activeSubcategory, landingProjects])
+  }, [activeCategory, activeSubcategory, systemsProjects, landingProjects])
 
   useEffect(() => {
-    if (!activeCategory || (activeCategory === 'landingPages' && !activeSubcategory)) return
+    if (!activeCategory || !activeSubcategory) return
 
     let cancelled = false
     const categoryProjects = visibleProjects
@@ -1634,6 +2802,15 @@ export function PortfolioCarousel() {
     return () => observer.disconnect()
   }, [])
 
+  const didMountRef = useRef(false)
+  useEffect(() => {
+    if (!didMountRef.current) {
+      didMountRef.current = true
+      return
+    }
+    carouselRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }, [activeCategory, activeSubcategory])
+
   useEffect(() => {
     if (!selectedMedia) return
 
@@ -1678,7 +2855,7 @@ export function PortfolioCarousel() {
   }
 
   return (
-    <section ref={carouselRef} className="relative z-20 flex min-h-svh flex-col items-center justify-center px-4 py-24 sm:px-8">
+    <section ref={carouselRef} className="relative z-20 flex min-h-svh scroll-mt-24 flex-col items-center justify-center px-4 py-24 sm:px-8">
       <div className="map-reveal mx-auto max-w-6xl w-full text-center">
         <p className="text-xs sm:text-sm tracking-[0.16em] text-[#dff3e8]">Our Portfolio</p>
         <h2 className="mt-2 sm:mt-3 font-brand text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white">
@@ -1714,7 +2891,6 @@ export function PortfolioCarousel() {
                 setActiveIndex(0)
                 setPreparedMediaCount(0)
                 setActiveSubcategory(null)
-                if (category.id === 'systems') setIsPreparingMedia(true)
                 setActiveCategory(category.id)
               }}
               className="group relative isolate flex aspect-square min-h-0 flex-col justify-end overflow-hidden rounded-xl border border-white/15 bg-[#121414] p-5 text-left transition duration-300 hover:-translate-y-1 hover:border-[#c8e6d9]/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#c8e6d9] sm:p-7"
@@ -1741,12 +2917,14 @@ export function PortfolioCarousel() {
             </button>
           ))}
         </div>
-      ) : activeCategory === 'landingPages' && !activeSubcategory ? (
+      ) : !activeSubcategory ? (
         <div className="mx-auto mt-8 w-full max-w-6xl sm:mt-12">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-3 sm:mb-5">
             <p className="font-brand text-lg font-bold text-white sm:text-xl">
-              Landing Pages
-              <span className="ml-2 text-sm font-normal text-white/50">{landingProjects.length} projects</span>
+              {activeCategory === 'systems' ? 'Systems' : 'Landing Pages'}
+              <span className="ml-2 text-sm font-normal text-white/50">
+                {(activeCategory === 'systems' ? systemsProjects : landingProjects).length} projects
+              </span>
             </p>
             <button
               type="button"
@@ -1802,7 +2980,7 @@ export function PortfolioCarousel() {
             <span className="h-2 w-2 rounded-full bg-[#dff3e8] shadow-[0_0_18px_4px_rgba(200,230,217,0.4)]" />
           </div>
           <p className="text-xs font-semibold uppercase text-[#c8e6d9]">
-            Preparing {activeCategory === 'systems' ? 'systems' : activeCategoryData?.title.toLowerCase() ?? 'landing pages'}
+            Preparing {activeCategoryData?.title.toLowerCase() ?? 'projects'}
           </p>
           <p className="mt-2 font-brand text-2xl font-black text-white sm:text-3xl">Loading the work</p>
           <div className="mt-6 h-1.5 w-full max-w-sm overflow-hidden rounded-full bg-white/10">
@@ -1819,13 +2997,13 @@ export function PortfolioCarousel() {
       <div className="mx-auto mt-8 w-full max-w-6xl sm:mt-12">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3 sm:mb-5">
           <p className="font-brand text-lg font-bold text-white sm:text-xl">
-            {activeCategory === 'systems' ? 'Systems' : activeCategoryData?.title ?? 'Landing Pages'}
+            {activeCategoryData?.title ?? 'Projects'}
             <span className="ml-2 text-sm font-normal text-white/50">{visibleProjects.length} projects</span>
           </p>
           <button
             type="button"
             onClick={() => {
-              if (activeCategory === 'landingPages' && activeSubcategory) {
+              if (activeSubcategory) {
                 setActiveSubcategory(null)
                 setIsPreparingMedia(false)
               } else {
