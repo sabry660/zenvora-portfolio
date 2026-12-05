@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { ChevronDown, ArrowRight, X, Download, Volume2, VolumeX } from 'lucide-react'
 import gsap from 'gsap'
 import { ParticleForest } from '../components/particle-forest/particle-forest'
@@ -20,6 +20,7 @@ import { SecuritySection } from '../components/security-section'
 import { usePWAInstall } from '../hooks/use-pwa-install'
 
 const WHATSAPP_NUMBER = '201017499342'
+const HOME_ENTERED_STORAGE_KEY = 'zenvora-home-entered'
 
 const copy = {
   navHome: 'Home',
@@ -88,9 +89,23 @@ export default function Page() {
   const started = useRef(false)
 
   // No GSAP displacement needed on mount — centering guaranteed by margin negative values, GSAP only does scale
-  useEffect(() => {
+  useLayoutEffect(() => {
     gsap.set(logoRef.current, { transformOrigin: '48.9% 40.4%' })
     gsap.set(siteScaleRef.current, { scale: 0.965 })
+  }, [])
+
+  useLayoutEffect(() => {
+    if (window.sessionStorage.getItem(HOME_ENTERED_STORAGE_KEY) !== 'true') return
+
+    started.current = true
+    gsap.set(logoRef.current, { opacity: 0 })
+    gsap.set(hintRef.current, { opacity: 0 })
+    gsap.set(heroRef.current, { pointerEvents: 'none' })
+    gsap.set(siteRef.current, { opacity: 1, pointerEvents: 'auto' })
+    gsap.set(siteScaleRef.current, { scale: 1 })
+    // Restore before paint so returning visitors do not see the entry screen again.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setEntered(true)
   }, [])
 
   // Scroll linkage: readingLine detects current section, activeNav follows
@@ -228,6 +243,7 @@ export default function Page() {
     tl.to(siteRef.current, { pointerEvents: 'auto', duration: 0 }, 3.2)
     // Unlock scrolling after entry animation completes, second screen can then scroll
     tl.call(() => {
+      window.sessionStorage.setItem(HOME_ENTERED_STORAGE_KEY, 'true')
       setEntered(true)
       setShowMusicPrompt(true)
     }, undefined, 3.4)
