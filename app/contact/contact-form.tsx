@@ -67,7 +67,7 @@ export default function ContactForm() {
               },
               {
                 label: 'WhatsApp',
-                value: <InfoLink href="https://wa.me/201017499342">+20 155 019 3699</InfoLink>,
+                value: <InfoLink href="https://wa.me/201017499342">201017499342</InfoLink>,
               },
               {
                 label: 'Facebook',
@@ -153,7 +153,7 @@ export default function ContactForm() {
       </p>
     </div>
 
-      <p className="mt-10 text-xs text-white/40">Last updated: 2026-08-18</p>
+      <p className="mt-10 text-xs text-white/40">Last updated: 2026-12-05</p>
     </div>
 
     <SiteFooter />
